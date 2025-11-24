@@ -2,11 +2,10 @@ import telebot
 from telebot import types
 import random
 
-# 🔒 ВСТАВЬ СЮДА СВОЙ ТОКЕН
-TOKEN = "7966284424:AAHYJCa7qnFeumlGNlg0tx6-5rPUy5cYNMU"
+TOKEN = "YOUR_TOKEN_HERE"
 bot = telebot.TeleBot(TOKEN)
 
-# 🟥 Attackers (38)
+# 🟥 Attackers
 attack_operators = [
 	"Ace", "Amaru", "Ash", "Blackbeard", "Blitz", "Brava", "Buck", "Capitão", "Deimos",
 	"Dokkaebi", "Finka", "Flores", "Fuze", "Glaz", "Gridlock", "Grim", "Hibana", "Iana",
@@ -14,7 +13,7 @@ attack_operators = [
 	"Raura", "Sens", "Sledge", "Striker", "Thatcher", "Thermite", "Twitch", "Zofia", "Zero"
 ]
 
-# 🟦 Defenders (37)
+# 🟦 Defenders
 defense_operators = [
 	"Alibi", "Aruni", "Azami", "Bandit", "Castle", "Caveira", "Clash", "Doc", "Echo",
 	"Ela", "Fenrir", "Frost", "Goyo", "Jäger", "Kaid", "Kapkan", "Lesion", "Maestro",
@@ -51,3 +50,4 @@ def inline_query_handler(inline_query):
 
 print("Bot is running...")
 bot.infinity_polling()
+
